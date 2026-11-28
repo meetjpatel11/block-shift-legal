@@ -1,13 +1,13 @@
-# Block Shift — Terms & Privacy Website
+# Block Color Puzzle — Terms & Privacy Website
 
-Static website for **Block Shift** (`com.funmintgames.blockcolourpuzzle`) hosting:
+Static website for **Block Color Puzzle** (`com.funmintgames.blockcolourpuzzle`) hosting:
 - `index.html` — Legal overview & support hub
 - `privacy.html` — Privacy Policy (AdMob, Google UMP EEA consent, Firebase Analytics/Crashlytics/Remote Config, IAP)
 - `terms.html` — Terms of Service
-- `styles.css` — Responsive dark-theme styling matching Block Shift
+- `styles.css` — Responsive dark-theme styling matching Block Color Puzzle
 
-## Before Publishing
-Search for `support@funmintgames.com` in `index.html`, `privacy.html`, and `terms.html` and replace it with your real support email address.
+## Contact Email
+Support email is configured as `funmintgames@gmail.com`.
 
 ## Host on GitHub Pages (Quick Steps)
 1. Create a new public repository on GitHub (for example `block-shift-legal`).
